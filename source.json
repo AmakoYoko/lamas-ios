@@ -5,6 +5,33 @@
   "iconURL": "https://courrier.lamas.one/ios/icon.png",
   "apps": [
     {
+      "name": "CliOS",
+      "bundleIdentifier": "one.lamas.clios",
+      "developerName": "Lamas",
+      "localizedDescription": "Compagnon de la Clio Edison : état, carte, trajets, essence, entretien, relais.",
+      "iconURL": "https://github.com/AmakoYoko/clios-ios/releases/download/latest/icon.png",
+      "tintColor": "ffb84d",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-03T22:57:30Z",
+          "size": 729275,
+          "downloadURL": "https://github.com/AmakoYoko/clios-ios/releases/download/latest/CliOS.ipa",
+          "localizedDescription": "CliOS iOS natif : SwiftUI (accueil, carte, trajets, essence, entretien, relais, parking, ambiance, musique) + widget",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocationWhenInUseUsageDescription": "CliOS affiche ta position sur la carte pour retrouver la voiture."
+        }
+      }
+    },
+    {
       "name": "Courrier",
       "bundleIdentifier": "one.lamas.courrier",
       "developerName": "Lamas",
