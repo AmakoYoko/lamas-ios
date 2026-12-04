@@ -13,12 +13,12 @@
       "tintColor": "ffb84d",
       "versions": [
         {
-          "version": "1.0.1",
-          "buildVersion": "1",
-          "date": "2026-12-03T22:57:30Z",
-          "size": 729275,
+          "version": "1.0.3",
+          "buildVersion": "3",
+          "date": "2026-12-04T08:21:52Z",
+          "size": 772809,
           "downloadURL": "https://github.com/AmakoYoko/clios-ios/releases/download/latest/CliOS.ipa",
-          "localizedDescription": "CliOS iOS natif : SwiftUI (accueil, carte, trajets, essence, entretien, relais, parking, ambiance, musique) + widget",
+          "localizedDescription": "Accueil : en-tête maison (plus de grand titre vide), jauge d'essence, stats compactes ; listes resserrées",
           "minOSVersion": "17.0"
         }
       ],
