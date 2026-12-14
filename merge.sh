@@ -7,7 +7,8 @@ grep -vE '^\s*(#|$)' apps.txt | while read -r url; do
   i=$((i+1)); curl -fsSL --retry 2 "$url" -o "$tmp/$i.json" || { echo "source injoignable : $url" >&2; touch "$tmp/ko"; }
 done
 # une source muette ferait disparaître son appli : on garde la source actuelle telle quelle
-if [ -e "$tmp/ko" ]; then echo "source incomplète : source.json inchangée" >&2; exit 0; fi
+# une source muette : ses applis sont reprises de la source actuelle (placée en dernier, priorité aux sources fraîches)
+if [ -e "$tmp/ko" ]; then rm "$tmp/ko"; cp source.json "$tmp/zz-ancienne.json"; echo "applis manquantes reprises de l'ancienne source" >&2; fi
 jq -s '{
   name: "Lamas", identifier: "one.lamas.source.all", subtitle: "Applis de Lamas Suite",
   iconURL: "https://courrier.lamas.one/ios/icon.png",
