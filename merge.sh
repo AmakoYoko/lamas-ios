@@ -4,8 +4,10 @@ set -euo pipefail
 tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT
 i=0
 grep -vE '^\s*(#|$)' apps.txt | while read -r url; do
-  i=$((i+1)); curl -fsSL "$url" -o "$tmp/$i.json" || echo "source injoignable : $url" >&2
+  i=$((i+1)); curl -fsSL --retry 2 "$url" -o "$tmp/$i.json" || { echo "source injoignable : $url" >&2; touch "$tmp/ko"; }
 done
+# une source muette ferait disparaître son appli : on garde la source actuelle telle quelle
+if [ -e "$tmp/ko" ]; then echo "source incomplète : source.json inchangée" >&2; exit 0; fi
 jq -s '{
   name: "Lamas", identifier: "one.lamas.source.all", subtitle: "Applis de Lamas Suite",
   iconURL: "https://courrier.lamas.one/ios/icon.png",
