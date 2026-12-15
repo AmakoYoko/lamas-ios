@@ -65,12 +65,12 @@
       "tintColor": "ffb84d",
       "versions": [
         {
-          "version": "1.0.4",
-          "buildVersion": "4",
-          "date": "2026-12-14T23:32:51Z",
-          "size": 4690611,
+          "version": "1.0.5",
+          "buildVersion": "5",
+          "date": "2026-12-15T07:20:38Z",
+          "size": 4752052,
           "downloadURL": "https://github.com/AmakoYoko/lamas-hub-ios/releases/download/latest/LamasHub.ipa",
-          "localizedDescription": "Logis : LogisUI sur le MainActor",
+          "localizedDescription": "Écrans pilotés par le serveur : applis distantes via hub.json, module Remote, briques nav et actions d'API",
           "minOSVersion": "18.0"
         }
       ],
