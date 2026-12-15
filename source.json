@@ -65,12 +65,12 @@
       "tintColor": "ffb84d",
       "versions": [
         {
-          "version": "1.0.6",
-          "buildVersion": "6",
-          "date": "2026-12-15T08:01:35Z",
-          "size": 4752050,
-          "downloadURL": "https://github.com/AmakoYoko/lamas-hub-ios/releases/download/b6/LamasHub.ipa",
-          "localizedDescription": "Build : IPA dans une release par build (évite l'écart de version avec la source fusionnée)",
+          "version": "1.0.8",
+          "buildVersion": "8",
+          "date": "2026-12-15T08:19:26Z",
+          "size": 4817310,
+          "downloadURL": "https://github.com/AmakoYoko/lamas-hub-ios/releases/download/b8/LamasHub.ipa",
+          "localizedDescription": "Logis et Palabre : style d'origine des applis web, barre d'onglets iOS (Accueil/Scènes/Autos/Plus, Conversations/En cours/Plus)",
           "minOSVersion": "18.0"
         }
       ],
