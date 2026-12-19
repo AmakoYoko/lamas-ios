@@ -65,12 +65,12 @@
       "tintColor": "4da3ff",
       "versions": [
         {
-          "version": "1.0.3",
-          "buildVersion": "3",
-          "date": "2026-12-19T14:39:25Z",
-          "size": 345303,
-          "downloadURL": "https://github.com/AmakoYoko/forme-scan-ios/releases/download/b3/FormeScan.ipa",
-          "localizedDescription": "Capture : relit l'état de la session (plus de chargement sans fin), fermeture sans erreur",
+          "version": "1.0.4",
+          "buildVersion": "4",
+          "date": "2026-12-19T15:35:48Z",
+          "size": 405565,
+          "downloadURL": "https://github.com/AmakoYoko/forme-scan-ios/releases/download/b4/FormeScan.ipa",
+          "localizedDescription": "Scan en direct : maillage ARKit (LiDAR) poussé vers Forme en temps réel, assemblage à la fin",
           "minOSVersion": "17.0"
         }
       ],
