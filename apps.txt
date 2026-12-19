@@ -3,3 +3,4 @@ https://github.com/AmakoYoko/music-ios/releases/download/latest/source.json
 https://courrier.lamas.one/ios/source.json
 https://github.com/AmakoYoko/clios-ios/releases/download/latest/source.json
 https://github.com/AmakoYoko/lamas-hub-ios/releases/download/latest/source.json
+https://github.com/AmakoYoko/forme-scan-ios/releases/download/latest/source.json
