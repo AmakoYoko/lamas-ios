@@ -65,12 +65,12 @@
       "tintColor": "4da3ff",
       "versions": [
         {
-          "version": "1.0.2",
-          "buildVersion": "2",
-          "date": "2026-12-19T13:35:14Z",
-          "size": 340569,
-          "downloadURL": "https://github.com/AmakoYoko/forme-scan-ios/releases/download/b2/FormeScan.ipa",
-          "localizedDescription": "Store : chargement sans accès concurrent",
+          "version": "1.0.3",
+          "buildVersion": "3",
+          "date": "2026-12-19T14:39:25Z",
+          "size": 345303,
+          "downloadURL": "https://github.com/AmakoYoko/forme-scan-ios/releases/download/b3/FormeScan.ipa",
+          "localizedDescription": "Capture : relit l'état de la session (plus de chargement sans fin), fermeture sans erreur",
           "minOSVersion": "17.0"
         }
       ],
