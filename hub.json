@@ -1,4 +1,29 @@
 {
   "version": 1,
-  "apps": []
+  "apps": [
+    {
+      "id": "messages",
+      "nom": "Messages",
+      "sous_titre": "Discussions",
+      "icone": "message-circle",
+      "couleur": "#8e8e93",
+      "couleur2": "#636366",
+      "serveur": "https://grindr.lamas.one",
+      "cookie": "session",
+      "connexion": "/login",
+      "ecran": "/api/hub/ecran",
+      "onglets": [
+        {
+          "titre": "Messages",
+          "icone": "message-circle",
+          "ecran": "/api/hub/ecran"
+        },
+        {
+          "titre": "À proximité",
+          "icone": "layout-grid",
+          "ecran": "/api/hub/grille"
+        }
+      ]
+    }
+  ]
 }
