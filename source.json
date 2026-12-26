@@ -90,12 +90,12 @@
       "tintColor": "ffb84d",
       "versions": [
         {
-          "version": "1.0.10",
-          "buildVersion": "10",
-          "date": "2026-12-15T18:45:19Z",
-          "size": 4915882,
-          "downloadURL": "https://github.com/AmakoYoko/lamas-hub-ios/releases/download/b10/LamasHub.ipa",
-          "localizedDescription": "Palabre : usage Claude (session 5 h, semaine) en tête de liste et dans Plus",
+          "version": "1.0.14",
+          "buildVersion": "14",
+          "date": "2026-12-26T12:32:27Z",
+          "size": 8644238,
+          "downloadURL": "https://github.com/AmakoYoko/lamas-hub-ios/releases/download/b14/LamasHub.ipa",
+          "localizedDescription": "Remote : RPressStyle (doublon de PressStyle)",
           "minOSVersion": "18.0"
         }
       ],
